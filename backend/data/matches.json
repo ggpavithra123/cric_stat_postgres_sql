@@ -1,0 +1,49 @@
+[
+  {
+    "id": "match_001",
+    "date": "February 17, 2005",
+    "venue": "Eden Park, Auckland",
+    "format": "T20I",
+    "matchNumber": "T20I No. 1 (First T20I ever played)",
+    "team1": "team_aus_001",
+    "team2": "team_nz_001",
+    "team1Score": {
+      "runs": 214,
+      "wickets": 5,
+      "overs": 20
+    },
+    "team2Score": {
+      "runs": 170,
+      "wickets": 10,
+      "overs": 20
+    },
+    "result": "Australia won by 44 runs",
+    "playerOfTheMatch": "player_ponting_001",
+    "players": [
+      "player_ponting_001",
+      "player_symonds_002",
+      "player_mills_003",
+      "player_cairns_004"
+    ]
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

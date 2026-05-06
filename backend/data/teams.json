@@ -1,0 +1,29 @@
+[
+  {
+    "id": "team_aus_001",
+    "name": "Australia",
+    "country": "Australia",
+    "code": "AUS",
+    "players": ["player_ponting_001", "player_symonds_002", "player_cummins_005", "player_head_006", "player_smith_008", "player_warner_009", "player_starc_010", "player_hazlewood_011", "player_labuschagne_012", "player_maxwell_013", "player_marsh_014"],
+    "totalRuns": 0,
+    "totalWickets": 0,
+    "avgStrikeRate": 0,
+    "avgEconomy": 0,
+    "totalCareerRuns": 0,
+    "totalCareerWickets": 0
+  },
+  {
+    "id": "team_nz_001",
+    "name": "New Zealand",
+    "country": "New Zealand",
+    "code": "NZ",
+    "players": ["player_mills_003", "player_cairns_004", "player_williamson_007", "player_boult_008", "player_southee_009", "player_taylor_010", "player_guptill_011", "player_neesham_012", "player_latham_013", "player_henry_014"],
+    "totalRuns": 0,
+    "totalWickets": 0,
+    "avgStrikeRate": 0,
+    "avgEconomy": 0,
+    "totalCareerRuns": 0,
+    "totalCareerWickets": 0
+  }
+]
+

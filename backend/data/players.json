@@ -1,0 +1,1844 @@
+[
+  {
+    "id": "player_ponting_001",
+    "name": "Ricky Ponting",
+    "fullName": "Ricky Thomas Ponting",
+    "dateOfBirth": "December 19, 1974",
+    "placeOfBirth": "Launceston, Tasmania, Australia",
+    "role": "Right-hand Batsman, Right-arm Medium Bowler",
+    "teams": ["Australia", "Tasmania", "Hobart Hurricanes"],
+    "match": {
+      "date": "February 17, 2005",
+      "venue": "Eden Park, Auckland",
+      "format": "T20I",
+      "matchNumber": "T20I No. 1 (First T20I ever played)",
+      "opponent": "New Zealand",
+      "result": "Australia won by 44 runs",
+      "playerOfTheMatch": true
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 98,
+      "balls": 55,
+      "fours": 8,
+      "sixes": 5,
+      "strikeRate": 178.18,
+      "notOut": false,
+      "highestScore": 98,
+      "average": 98.00,
+      "centuries": 0,
+      "halfCenturies": 1
+    },
+    "bowling": {
+      "overs": 0,
+      "maidens": 0,
+      "runs": 0,
+      "wickets": 0,
+      "economy": 0.00,
+      "average": 0.00,
+      "strikeRate": 0.00,
+      "bestFigures": "N/A"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 168,
+        "runs": 13378,
+        "average": 51.85,
+        "centuries": 41,
+        "halfCenturies": 62,
+        "highestScore": 257
+      },
+      "odi": {
+        "matches": 375,
+        "runs": 13704,
+        "average": 42.03,
+        "centuries": 30,
+        "halfCenturies": 82,
+        "highestScore": 164
+      },
+      "t20i": {
+        "matches": 17,
+        "runs": 401,
+        "average": 28.64,
+        "centuries": 0,
+        "halfCenturies": 2,
+        "highestScore": 98
+      }
+    },
+    "achievements": [
+      "ICC Hall of Fame Inductee (2018)",
+      "Most successful captain in international cricket (220 wins)",
+      "Led Australia to World Cup victories in 2003 and 2007",
+      "Australia's leading run-scorer in Tests and ODIs",
+      "Player of the Match in first ever T20I"
+    ]
+  },
+  {
+    "id": "player_symonds_002",
+    "name": "Andrew Symonds",
+    "fullName": "Andrew Symonds",
+    "dateOfBirth": "June 9, 1975",
+    "placeOfBirth": "Birmingham, England (raised in Queensland, Australia)",
+    "role": "Right-hand Batsman, Right-arm Medium/Off-spin Bowler",
+    "teams": ["Australia", "Queensland", "Deccan Chargers", "Mumbai Indians"],
+    "match": {
+      "date": "February 17, 2005",
+      "venue": "Eden Park, Auckland",
+      "format": "T20I",
+      "matchNumber": "T20I No. 1 (First T20I ever played)",
+      "opponent": "New Zealand",
+      "result": "Australia won by 44 runs",
+      "playerOfTheMatch": false
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 85,
+      "balls": 46,
+      "fours": 7,
+      "sixes": 4,
+      "strikeRate": 184.78,
+      "notOut": false,
+      "highestScore": 85,
+      "average": 85.00,
+      "centuries": 0,
+      "halfCenturies": 1
+    },
+    "bowling": {
+      "overs": 2,
+      "maidens": 0,
+      "runs": 18,
+      "wickets": 1,
+      "economy": 9.00,
+      "average": 18.00,
+      "strikeRate": 12.00,
+      "bestFigures": "1/18"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 26,
+        "runs": 1462,
+        "average": 40.61,
+        "centuries": 2,
+        "halfCenturies": 10,
+        "highestScore": 162,
+        "wickets": 2,
+        "bowlingAverage": 60.50
+      },
+      "odi": {
+        "matches": 198,
+        "runs": 5088,
+        "average": 39.75,
+        "centuries": 6,
+        "halfCenturies": 30,
+        "highestScore": 156,
+        "wickets": 133,
+        "bowlingAverage": 37.25
+      },
+      "t20i": {
+        "matches": 14,
+        "runs": 337,
+        "average": 48.14,
+        "centuries": 0,
+        "halfCenturies": 1,
+        "highestScore": 85,
+        "wickets": 8,
+        "bowlingAverage": 30.00
+      }
+    },
+    "achievements": [
+      "2003 Cricket World Cup Winner (scored 143* against Pakistan)",
+      "2007 Cricket World Cup Winner",
+      "All-rounder with 5,088 ODI runs and 133 ODI wickets",
+      "Played in the first ever T20I match",
+      "Over 5,000 runs and 100 wickets in Australian domestic cricket"
+    ]
+  },
+  {
+    "id": "player_mills_003",
+    "name": "Kyle Mills",
+    "fullName": "Kyle David Mills",
+    "dateOfBirth": "March 15, 1979",
+    "placeOfBirth": "Auckland, New Zealand",
+    "role": "Right-arm Fast-medium Bowler, Right-hand Batsman",
+    "teams": ["New Zealand", "Auckland", "Mumbai Indians"],
+    "match": {
+      "date": "February 17, 2005",
+      "venue": "Eden Park, Auckland",
+      "format": "T20I",
+      "matchNumber": "T20I No. 1 (First T20I ever played)",
+      "opponent": "Australia",
+      "result": "New Zealand lost by 44 runs",
+      "playerOfTheMatch": false
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 8,
+      "balls": 6,
+      "fours": 1,
+      "sixes": 0,
+      "strikeRate": 133.33,
+      "notOut": false,
+      "highestScore": 8,
+      "average": 8.00,
+      "centuries": 0,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 4,
+      "maidens": 0,
+      "runs": 42,
+      "wickets": 2,
+      "economy": 10.50,
+      "average": 21.00,
+      "strikeRate": 12.00,
+      "bestFigures": "2/42"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 19,
+        "runs": 181,
+        "average": 8.23,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 57,
+        "wickets": 44,
+        "bowlingAverage": 33.02,
+        "bestBowling": "4/16",
+        "economy": 2.99
+      },
+      "odi": {
+        "matches": 170,
+        "runs": 330,
+        "average": 6.60,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 54,
+        "wickets": 240,
+        "bowlingAverage": 27.02,
+        "bestBowling": "5/25",
+        "economy": 4.72
+      },
+      "t20i": {
+        "matches": 42,
+        "runs": 45,
+        "average": 4.50,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 12,
+        "wickets": 43,
+        "bowlingAverage": 28.55,
+        "bestBowling": "3/26",
+        "economy": 8.21
+      }
+    },
+    "achievements": [
+      "New Zealand's second-highest ODI wicket-taker (240 wickets)",
+      "Played in the first ever T20I match",
+      "Best ODI bowling: 5/25",
+      "170 ODIs with 240 wickets at average of 27.02"
+    ]
+  },
+  {
+    "id": "player_cairns_004",
+    "name": "Chris Cairns",
+    "fullName": "Christopher Lance Cairns",
+    "dateOfBirth": "June 13, 1970",
+    "placeOfBirth": "Picton, New Zealand",
+    "role": "Right-arm Fast-medium Bowler, Right-hand Batsman (All-rounder)",
+    "teams": ["New Zealand", "Canterbury", "Nottinghamshire"],
+    "match": {
+      "date": "February 17, 2005",
+      "venue": "Eden Park, Auckland",
+      "format": "T20I",
+      "matchNumber": "T20I No. 1 (First T20I ever played)",
+      "opponent": "Australia",
+      "result": "New Zealand lost by 44 runs",
+      "playerOfTheMatch": false
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 12,
+      "balls": 10,
+      "fours": 1,
+      "sixes": 1,
+      "strikeRate": 120.00,
+      "notOut": false,
+      "highestScore": 12,
+      "average": 12.00,
+      "centuries": 0,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 4,
+      "maidens": 0,
+      "runs": 35,
+      "wickets": 1,
+      "economy": 8.75,
+      "average": 35.00,
+      "strikeRate": 24.00,
+      "bestFigures": "1/35"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 62,
+        "runs": 3320,
+        "average": 33.53,
+        "centuries": 5,
+        "halfCenturies": 22,
+        "highestScore": 158,
+        "wickets": 218,
+        "bowlingAverage": 29.40,
+        "bestBowling": "7/27",
+        "economy": 2.82,
+        "fiveWicketHauls": 13
+      },
+      "odi": {
+        "matches": 215,
+        "runs": 4950,
+        "average": 29.46,
+        "centuries": 4,
+        "halfCenturies": 26,
+        "highestScore": 115,
+        "wickets": 201,
+        "bowlingAverage": 32.80,
+        "bestBowling": "5/42",
+        "economy": 4.30,
+        "fiveWicketHauls": 1
+      },
+      "t20i": {
+        "matches": 2,
+        "runs": 3,
+        "average": 3.00,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 3,
+        "wickets": 1,
+        "bowlingAverage": 35.00,
+        "bestBowling": "1/35",
+        "economy": 8.75
+      }
+    },
+    "achievements": [
+      "2000 ICC KnockOut Trophy Winner (scored 102* in final against India)",
+      "New Zealand's first ICC trophy victory",
+      "218 Test wickets at average of 29.40",
+      "201 ODI wickets at average of 32.80",
+      "13 five-wicket hauls in Test cricket"
+    ]
+  },
+  {
+    "id": "player_cummins_005",
+    "name": "Pat Cummins",
+    "fullName": "Patrick James Cummins",
+    "dateOfBirth": "May 8, 1993",
+    "placeOfBirth": "Westmead, Sydney, New South Wales, Australia",
+    "role": "Right-arm Fast Bowler, Right-hand Batsman",
+    "teams": ["Australia", "New South Wales", "Kolkata Knight Riders", "Sydney Thunder"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": false
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 15,
+      "balls": 20,
+      "fours": 2,
+      "sixes": 0,
+      "strikeRate": 75.00,
+      "notOut": false,
+      "highestScore": 15,
+      "average": 15.00,
+      "centuries": 0,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 10,
+      "maidens": 2,
+      "runs": 25,
+      "wickets": 3,
+      "economy": 2.50,
+      "average": 8.33,
+      "strikeRate": 20.00,
+      "bestFigures": "3/25"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 72,
+        "runs": 1330,
+        "average": 18.50,
+        "centuries": 0,
+        "halfCenturies": 1,
+        "highestScore": 63,
+        "wickets": 312,
+        "bowlingAverage": 22.10,
+        "bestBowling": "6/23",
+        "economy": 2.89,
+        "fiveWicketHauls": 14,
+        "tenWicketHauls": 2
+      },
+      "odi": {
+        "matches": 88,
+        "runs": 380,
+        "average": 12.50,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 28,
+        "wickets": 141,
+        "bowlingAverage": 28.50,
+        "bestBowling": "5/70",
+        "economy": 5.10,
+        "fiveWicketHauls": 1
+      },
+      "t20i": {
+        "matches": 52,
+        "runs": 120,
+        "average": 8.00,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 13,
+        "wickets": 55,
+        "bowlingAverage": 24.20,
+        "bestBowling": "3/15",
+        "economy": 7.20
+      }
+    },
+    "achievements": [
+      "Current Australia Test Captain (since 2021)",
+      "312 Test wickets at average of 22.10",
+      "14 five-wicket hauls in Test cricket",
+      "2 ten-wicket hauls in Test cricket",
+      "Best Test bowling: 6/23",
+      "ICC Test Cricketer of the Year (2019)",
+      "Wisden Cricketer of the Year (2020)",
+      "World Test Championship Winner (2023)",
+      "ICC Cricket World Cup Winner (2023)",
+      "One of the world's premier fast bowlers"
+    ]
+  },
+  {
+    "id": "player_head_006",
+    "name": "Travis Head",
+    "fullName": "Travis Michael Head",
+    "dateOfBirth": "December 29, 1993",
+    "placeOfBirth": "Adelaide, South Australia, Australia",
+    "role": "Left-hand Batsman, Right-arm Off-break Bowler",
+    "teams": ["Australia", "South Australia", "Adelaide Strikers", "Sunrisers Hyderabad", "Washington Freedom"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": true
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 163,
+      "balls": 174,
+      "fours": 18,
+      "sixes": 6,
+      "strikeRate": 93.68,
+      "notOut": false,
+      "highestScore": 163,
+      "average": 163.00,
+      "centuries": 1,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 2,
+      "maidens": 0,
+      "runs": 12,
+      "wickets": 0,
+      "economy": 6.00,
+      "average": 0.00,
+      "strikeRate": 0.00,
+      "bestFigures": "N/A"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 47,
+        "runs": 3197,
+        "average": 45.67,
+        "centuries": 8,
+        "halfCenturies": 15,
+        "highestScore": 163,
+        "wickets": 5,
+        "bowlingAverage": 42.80,
+        "bestBowling": "1/4",
+        "economy": 3.20
+      },
+      "odi": {
+        "matches": 79,
+        "runs": 3007,
+        "average": 43.57,
+        "centuries": 7,
+        "halfCenturies": 17,
+        "highestScore": 154,
+        "wickets": 28,
+        "bowlingAverage": 41.14,
+        "bestBowling": "2/10",
+        "economy": 5.10
+      },
+      "t20i": {
+        "matches": 47,
+        "runs": 1197,
+        "average": 29.19,
+        "centuries": 0,
+        "halfCenturies": 5,
+        "highestScore": 91,
+        "wickets": 1,
+        "bowlingAverage": 56.00,
+        "bestBowling": "1/16",
+        "economy": 7.50
+      }
+    },
+    "battingRecords": [
+      {
+        "format": "Test",
+        "records": [
+          "3rd Best strike rate in an innings (142.86) - Test matches",
+          "Highest score: 163",
+          "8 Test centuries",
+          "15 Test half-centuries"
+        ]
+      },
+      {
+        "format": "ODI",
+        "records": [
+          "9th Highest partnership for the first wicket (269) - One-Day International",
+          "Opening the batting and bowling in the same match - One-Day International",
+          "7 ODI centuries",
+          "17 ODI half-centuries",
+          "Highest score: 154*",
+          "154* v England - Winner of Men's ODI batting performance of the year (2025)"
+        ]
+      },
+      {
+        "format": "T20I",
+        "records": [
+          "Highest score: 91",
+          "5 T20I half-centuries"
+        ]
+      }
+    ],
+    "achievements": [
+      "ICC Cricket World Cup Winner (2023)",
+      "World Test Championship Winner (2023)",
+      "7 ODI centuries including 154* against England",
+      "8 Test centuries with highest score of 163",
+      "Winner of Men's ODI batting performance of the year (2025)",
+      "269-run opening partnership in ODI (9th highest)",
+      "Can open batting and bowling in same match (ODI)",
+      "Represented Australia in all three formats"
+    ]
+  },
+  {
+    "id": "player_williamson_007",
+    "name": "Kane Williamson",
+    "fullName": "Kane Stuart Williamson",
+    "dateOfBirth": "August 8, 1990",
+    "placeOfBirth": "Tauranga, Bay of Plenty, New Zealand",
+    "role": "Right-hand Batsman, Right-arm Off-break Bowler",
+    "teams": ["New Zealand", "Northern Districts", "Sunrisers Hyderabad", "Durban Super Giants", "London Spirit"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": true
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 132,
+      "balls": 178,
+      "fours": 15,
+      "sixes": 2,
+      "strikeRate": 74.16,
+      "notOut": false,
+      "highestScore": 132,
+      "average": 132.00,
+      "centuries": 1,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 1,
+      "maidens": 0,
+      "runs": 8,
+      "wickets": 0,
+      "economy": 8.00,
+      "average": 0.00,
+      "strikeRate": 0.00,
+      "bestFigures": "N/A"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 100,
+        "runs": 9000,
+        "average": 54.50,
+        "centuries": 32,
+        "halfCenturies": 33,
+        "highestScore": 251,
+        "wickets": 29,
+        "bowlingAverage": 40.50,
+        "bestBowling": "4/44",
+        "economy": 2.80
+      },
+      "odi": {
+        "matches": 170,
+        "runs": 7000,
+        "average": 47.50,
+        "centuries": 14,
+        "halfCenturies": 45,
+        "highestScore": 148,
+        "wickets": 40,
+        "bowlingAverage": 35.20,
+        "bestBowling": "4/22",
+        "economy": 4.50
+      },
+      "t20i": {
+        "matches": 95,
+        "runs": 2500,
+        "average": 33.50,
+        "centuries": 0,
+        "halfCenturies": 18,
+        "highestScore": 95,
+        "wickets": 28,
+        "bowlingAverage": 28.50,
+        "bestBowling": "4/15",
+        "economy": 6.80
+      }
+    },
+    "battingRecords": [
+      {
+        "format": "Test",
+        "records": [
+          "Hundred on debut (131) - Test matches",
+          "Hundred in each innings of a match - Test matches",
+          "8th Fastest to 9000 runs (182 innings) - Test matches",
+          "5000 runs and 50 fielding dismissals - Test matches",
+          "2nd Highest partnership for the sixth wicket (365*) - Test matches"
+        ]
+      },
+      {
+        "format": "ODI",
+        "records": [
+          "9th Youngest captain (21y 332d) - One-Day International",
+          "8th Most runs in a series by a captain (578) - One-Day International",
+          "2nd Most nineties in career (9) - One-Day International",
+          "3rd Fifties in consecutive innings (6) - One-Day International",
+          "3rd Fastest to 7000 runs (159 innings) - One-Day International",
+          "5000 runs and 50 fielding dismissals - One-Day International"
+        ]
+      },
+      {
+        "format": "T20I",
+        "records": [
+          "5th Most matches as captain (75) - Twenty20 International",
+          "4th Highest percentage of runs in a completed innings (70%) - Twenty20 International",
+          "9th Fastest to 2500 runs (86 innings) - Twenty20 International"
+        ]
+      },
+      {
+        "format": "Combined",
+        "records": [
+          "9th Most matches as captain (206) - Combined Test, ODI and T20I record",
+          "5th Most runs in a calendar year (2692) - Combined Test, ODI and T20I record",
+          "2nd Most nineties in career (15) - Combined Test, ODI and T20I record",
+          "3rd Fifties in consecutive innings (7) - Combined Test, ODI and T20I record"
+        ]
+      }
+    ],
+    "achievements": [
+      "Current New Zealand Captain (Test, ODI, T20I)",
+      "ICC World Test Championship Winner (2021)",
+      "ICC Cricket World Cup Runner-up (2015, 2019)",
+      "8th Fastest to 9000 Test runs (182 innings)",
+      "3rd Fastest to 7000 ODI runs (159 innings)",
+      "Hundred on Test debut (131)",
+      "Hundred in each innings of a Test match",
+      "2nd Highest partnership for 6th wicket in Tests (365*)",
+      "5th Most runs in a calendar year (2692)",
+      "2nd Most nineties in career across all formats (15)",
+      "Wisden Leading Cricketer in the World (2015)"
+    ]
+  },
+  {
+    "id": "player_smith_008",
+    "name": "Steve Smith",
+    "fullName": "Steven Peter Devereux Smith",
+    "dateOfBirth": "June 2, 1989",
+    "placeOfBirth": "Sydney, New South Wales, Australia",
+    "role": "Right-hand Batsman, Right-arm Leg-spin Bowler",
+    "teams": ["Australia", "New South Wales", "Rajasthan Royals", "Sydney Sixers"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": true
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 144,
+      "balls": 219,
+      "fours": 16,
+      "sixes": 2,
+      "strikeRate": 65.75,
+      "notOut": false,
+      "highestScore": 144,
+      "average": 144.00,
+      "centuries": 1,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 3,
+      "maidens": 0,
+      "runs": 18,
+      "wickets": 1,
+      "economy": 6.00,
+      "average": 18.00,
+      "strikeRate": 18.00,
+      "bestFigures": "1/18"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 109,
+        "runs": 9514,
+        "average": 58.61,
+        "centuries": 32,
+        "halfCenturies": 40,
+        "highestScore": 239,
+        "wickets": 19,
+        "bowlingAverage": 53.05,
+        "bestBowling": "3/51",
+        "economy": 3.50
+      },
+      "odi": {
+        "matches": 155,
+        "runs": 5409,
+        "average": 44.71,
+        "centuries": 12,
+        "halfCenturies": 33,
+        "highestScore": 164,
+        "wickets": 28,
+        "bowlingAverage": 34.82,
+        "bestBowling": "3/16",
+        "economy": 4.80
+      },
+      "t20i": {
+        "matches": 65,
+        "runs": 1008,
+        "average": 25.20,
+        "centuries": 0,
+        "halfCenturies": 4,
+        "highestScore": 90,
+        "wickets": 17,
+        "bowlingAverage": 21.35,
+        "bestBowling": "2/15",
+        "economy": 6.50
+      }
+    },
+    "achievements": [
+      "ICC Cricketer of the Year (2015, 2017)",
+      "ICC Test Cricketer of the Year (2015, 2017)",
+      "32 Test centuries with highest score of 239",
+      "Former Australia Test Captain",
+      "One of the world's best Test batsmen"
+    ]
+  },
+  {
+    "id": "player_warner_009",
+    "name": "David Warner",
+    "fullName": "David Andrew Warner",
+    "dateOfBirth": "October 27, 1986",
+    "placeOfBirth": "Paddington, Sydney, New South Wales, Australia",
+    "role": "Left-hand Opening Batsman, Right-arm Leg-break Bowler",
+    "teams": ["Australia", "New South Wales", "Sunrisers Hyderabad", "Delhi Capitals"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": true
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 164,
+      "balls": 211,
+      "fours": 20,
+      "sixes": 4,
+      "strikeRate": 77.73,
+      "notOut": false,
+      "highestScore": 164,
+      "average": 164.00,
+      "centuries": 1,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 0,
+      "maidens": 0,
+      "runs": 0,
+      "wickets": 0,
+      "economy": 0.00,
+      "average": 0.00,
+      "strikeRate": 0.00,
+      "bestFigures": "N/A"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 112,
+        "runs": 8786,
+        "average": 44.59,
+        "centuries": 26,
+        "halfCenturies": 37,
+        "highestScore": 335
+      },
+      "odi": {
+        "matches": 161,
+        "runs": 6932,
+        "average": 45.30,
+        "centuries": 22,
+        "halfCenturies": 33,
+        "highestScore": 179
+      },
+      "t20i": {
+        "matches": 99,
+        "runs": 2894,
+        "average": 32.88,
+        "centuries": 1,
+        "halfCenturies": 24,
+        "highestScore": 100
+      }
+    },
+    "achievements": [
+      "ICC Cricket World Cup Winner (2015, 2023)",
+      "26 Test centuries including highest score of 335",
+      "22 ODI centuries",
+      "Fastest Australian to 5000 Test runs",
+      "One of Australia's greatest opening batsmen"
+    ]
+  },
+  {
+    "id": "player_starc_010",
+    "name": "Mitchell Starc",
+    "fullName": "Mitchell Aaron Starc",
+    "dateOfBirth": "January 30, 1990",
+    "placeOfBirth": "Baulkham Hills, Sydney, New South Wales, Australia",
+    "role": "Left-arm Fast Bowler, Left-hand Batsman",
+    "teams": ["Australia", "New South Wales", "Kolkata Knight Riders", "Sydney Sixers"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": false
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 12,
+      "balls": 18,
+      "fours": 1,
+      "sixes": 0,
+      "strikeRate": 66.67,
+      "notOut": false,
+      "highestScore": 12,
+      "average": 12.00,
+      "centuries": 0,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 10,
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 4,
+      "economy": 2.80,
+      "average": 7.00,
+      "strikeRate": 15.00,
+      "bestFigures": "4/28"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 82,
+        "runs": 1025,
+        "average": 22.28,
+        "centuries": 0,
+        "halfCenturies": 1,
+        "highestScore": 99,
+        "wickets": 333,
+        "bowlingAverage": 27.49,
+        "bestBowling": "6/50",
+        "economy": 3.41,
+        "fiveWicketHauls": 14
+      },
+      "odi": {
+        "matches": 121,
+        "runs": 304,
+        "average": 8.22,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 52,
+        "wickets": 230,
+        "bowlingAverage": 22.90,
+        "bestBowling": "6/28",
+        "economy": 5.11,
+        "fiveWicketHauls": 9
+      },
+      "t20i": {
+        "matches": 58,
+        "runs": 47,
+        "average": 5.88,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 11,
+        "wickets": 73,
+        "bowlingAverage": 22.91,
+        "bestBowling": "4/20",
+        "economy": 7.63
+      }
+    },
+    "achievements": [
+      "ICC Cricket World Cup Winner (2015, 2023)",
+      "333 Test wickets at average of 27.49",
+      "230 ODI wickets at average of 22.90",
+      "14 five-wicket hauls in Test cricket",
+      "One of the world's premier fast bowlers"
+    ]
+  },
+  {
+    "id": "player_hazlewood_011",
+    "name": "Josh Hazlewood",
+    "fullName": "Joshua Reginald Hazlewood",
+    "dateOfBirth": "January 8, 1991",
+    "placeOfBirth": "Tamworth, New South Wales, Australia",
+    "role": "Right-arm Fast-medium Bowler, Left-hand Batsman",
+    "teams": ["Australia", "New South Wales", "Chennai Super Kings", "Sydney Thunder"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": false
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 8,
+      "balls": 12,
+      "fours": 1,
+      "sixes": 0,
+      "strikeRate": 66.67,
+      "notOut": false,
+      "highestScore": 8,
+      "average": 8.00,
+      "centuries": 0,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 9,
+      "maidens": 2,
+      "runs": 22,
+      "wickets": 3,
+      "economy": 2.44,
+      "average": 7.33,
+      "strikeRate": 18.00,
+      "bestFigures": "3/22"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 69,
+        "runs": 456,
+        "average": 10.13,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 39,
+        "wickets": 262,
+        "bowlingAverage": 25.65,
+        "bestBowling": "6/25",
+        "economy": 2.78,
+        "fiveWicketHauls": 10
+      },
+      "odi": {
+        "matches": 79,
+        "runs": 108,
+        "average": 6.35,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 23,
+        "wickets": 141,
+        "bowlingAverage": 25.12,
+        "bestBowling": "6/52",
+        "economy": 4.73,
+        "fiveWicketHauls": 2
+      },
+      "t20i": {
+        "matches": 41,
+        "runs": 12,
+        "average": 4.00,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 6,
+        "wickets": 58,
+        "bowlingAverage": 20.12,
+        "bestBowling": "4/12",
+        "economy": 7.62
+      }
+    },
+    "achievements": [
+      "ICC Cricket World Cup Winner (2015, 2023)",
+      "262 Test wickets at average of 25.65",
+      "141 ODI wickets at average of 25.12",
+      "10 five-wicket hauls in Test cricket",
+      "Known for accuracy and consistency"
+    ]
+  },
+  {
+    "id": "player_labuschagne_012",
+    "name": "Marnus Labuschagne",
+    "fullName": "Marnus Labuschagne",
+    "dateOfBirth": "June 22, 1994",
+    "placeOfBirth": "Klerksdorp, South Africa",
+    "role": "Right-hand Batsman, Right-arm Leg-break Bowler",
+    "teams": ["Australia", "Queensland", "Glamorgan", "Brisbane Heat"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": true
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 152,
+      "balls": 245,
+      "fours": 18,
+      "sixes": 3,
+      "strikeRate": 62.04,
+      "notOut": false,
+      "highestScore": 152,
+      "average": 152.00,
+      "centuries": 1,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 2,
+      "maidens": 0,
+      "runs": 10,
+      "wickets": 0,
+      "economy": 5.00,
+      "average": 0.00,
+      "strikeRate": 0.00,
+      "bestFigures": "N/A"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 44,
+        "runs": 3721,
+        "average": 52.41,
+        "centuries": 11,
+        "halfCenturies": 18,
+        "highestScore": 215,
+        "wickets": 5,
+        "bowlingAverage": 60.20,
+        "bestBowling": "1/8",
+        "economy": 3.20
+      },
+      "odi": {
+        "matches": 30,
+        "runs": 847,
+        "average": 31.37,
+        "centuries": 1,
+        "halfCenturies": 5,
+        "highestScore": 124,
+        "wickets": 0,
+        "bowlingAverage": 0.00,
+        "bestBowling": "N/A",
+        "economy": 0.00
+      },
+      "t20i": {
+        "matches": 8,
+        "runs": 78,
+        "average": 11.14,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 29,
+        "wickets": 0,
+        "bowlingAverage": 0.00,
+        "bestBowling": "N/A",
+        "economy": 0.00
+      }
+    },
+    "achievements": [
+      "ICC Test Cricketer of the Year (2020)",
+      "11 Test centuries with highest score of 215",
+      "Fastest to 2000 Test runs for Australia",
+      "Number 1 Test batsman ranking (2020)"
+    ]
+  },
+  {
+    "id": "player_maxwell_013",
+    "name": "Glenn Maxwell",
+    "fullName": "Glenn James Maxwell",
+    "dateOfBirth": "October 14, 1988",
+    "placeOfBirth": "Kew, Victoria, Australia",
+    "role": "Right-hand Batsman, Right-arm Off-break Bowler",
+    "teams": ["Australia", "Victoria", "Royal Challengers Bangalore", "Melbourne Stars"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": true
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 201,
+      "balls": 128,
+      "fours": 21,
+      "sixes": 10,
+      "strikeRate": 157.03,
+      "notOut": true,
+      "highestScore": 201,
+      "average": 201.00,
+      "centuries": 1,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 4,
+      "maidens": 0,
+      "runs": 28,
+      "wickets": 2,
+      "economy": 7.00,
+      "average": 14.00,
+      "strikeRate": 12.00,
+      "bestFigures": "2/28"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 7,
+        "runs": 339,
+        "average": 26.08,
+        "centuries": 1,
+        "halfCenturies": 0,
+        "highestScore": 104,
+        "wickets": 2,
+        "bowlingAverage": 42.50,
+        "bestBowling": "1/12",
+        "economy": 3.50
+      },
+      "odi": {
+        "matches": 136,
+        "runs": 3963,
+        "average": 34.77,
+        "centuries": 4,
+        "halfCenturies": 25,
+        "highestScore": 201,
+        "wickets": 60,
+        "bowlingAverage": 45.15,
+        "bestBowling": "4/46",
+        "economy": 5.55
+      },
+      "t20i": {
+        "matches": 98,
+        "runs": 2140,
+        "average": 28.53,
+        "centuries": 3,
+        "halfCenturies": 10,
+        "highestScore": 145,
+        "wickets": 39,
+        "bowlingAverage": 30.51,
+        "bestBowling": "3/10",
+        "economy": 7.54
+      }
+    },
+    "achievements": [
+      "ICC Cricket World Cup Winner (2015, 2023)",
+      "Fastest ODI century for Australia (51 balls)",
+      "201* in ODI - highest score by an Australian",
+      "Known as 'The Big Show' for explosive batting"
+    ]
+  },
+  {
+    "id": "player_marsh_014",
+    "name": "Mitchell Marsh",
+    "fullName": "Mitchell Ross Marsh",
+    "dateOfBirth": "October 20, 1991",
+    "placeOfBirth": "Attadale, Western Australia, Australia",
+    "role": "Right-hand Batsman, Right-arm Medium-fast Bowler",
+    "teams": ["Australia", "Western Australia", "Delhi Capitals", "Perth Scorchers"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": true
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 177,
+      "balls": 132,
+      "fours": 17,
+      "sixes": 9,
+      "strikeRate": 134.09,
+      "notOut": false,
+      "highestScore": 177,
+      "average": 177.00,
+      "centuries": 1,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 6,
+      "maidens": 0,
+      "runs": 35,
+      "wickets": 2,
+      "economy": 5.83,
+      "average": 17.50,
+      "strikeRate": 18.00,
+      "bestFigures": "2/35"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 38,
+        "runs": 1524,
+        "average": 25.40,
+        "centuries": 2,
+        "halfCenturies": 7,
+        "highestScore": 181,
+        "wickets": 45,
+        "bowlingAverage": 38.64,
+        "bestBowling": "4/61",
+        "economy": 3.20
+      },
+      "odi": {
+        "matches": 89,
+        "runs": 2208,
+        "average": 34.50,
+        "centuries": 2,
+        "halfCenturies": 15,
+        "highestScore": 177,
+        "wickets": 54,
+        "bowlingAverage": 36.24,
+        "bestBowling": "4/24",
+        "economy": 5.45
+      },
+      "t20i": {
+        "matches": 49,
+        "runs": 1234,
+        "average": 33.35,
+        "centuries": 0,
+        "halfCenturies": 8,
+        "highestScore": 92,
+        "wickets": 15,
+        "bowlingAverage": 22.33,
+        "bestBowling": "3/24",
+        "economy": 7.80
+      }
+    },
+    "achievements": [
+      "ICC Cricket World Cup Winner (2023)",
+      "ICC T20 World Cup Winner (2021)",
+      "Player of the Match in 2023 World Cup Final",
+      "Powerful all-rounder with explosive batting"
+    ]
+  },
+  {
+    "id": "player_boult_008",
+    "name": "Trent Boult",
+    "fullName": "Trent Alexander Boult",
+    "dateOfBirth": "July 22, 1989",
+    "placeOfBirth": "Rotorua, Bay of Plenty, New Zealand",
+    "role": "Left-arm Fast-medium Bowler, Right-hand Batsman",
+    "teams": ["New Zealand", "Northern Districts", "Rajasthan Royals", "Mumbai Indians"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": false
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 5,
+      "balls": 8,
+      "fours": 0,
+      "sixes": 0,
+      "strikeRate": 62.50,
+      "notOut": false,
+      "highestScore": 5,
+      "average": 5.00,
+      "centuries": 0,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 10,
+      "maidens": 2,
+      "runs": 24,
+      "wickets": 5,
+      "economy": 2.40,
+      "average": 4.80,
+      "strikeRate": 12.00,
+      "bestFigures": "5/24"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 78,
+        "runs": 763,
+        "average": 15.57,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 52,
+        "wickets": 317,
+        "bowlingAverage": 27.49,
+        "bestBowling": "6/30",
+        "economy": 2.94,
+        "fiveWicketHauls": 10
+      },
+      "odi": {
+        "matches": 109,
+        "runs": 194,
+        "average": 8.08,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 21,
+        "wickets": 211,
+        "bowlingAverage": 25.05,
+        "bestBowling": "7/34",
+        "economy": 5.08,
+        "fiveWicketHauls": 5
+      },
+      "t20i": {
+        "matches": 55,
+        "runs": 30,
+        "average": 5.00,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 14,
+        "wickets": 74,
+        "bowlingAverage": 22.93,
+        "bestBowling": "4/13",
+        "economy": 7.62
+      }
+    },
+    "achievements": [
+      "ICC World Test Championship Winner (2021)",
+      "317 Test wickets at average of 27.49",
+      "211 ODI wickets at average of 25.05",
+      "10 five-wicket hauls in Test cricket",
+      "One of New Zealand's greatest fast bowlers"
+    ]
+  },
+  {
+    "id": "player_southee_009",
+    "name": "Tim Southee",
+    "fullName": "Timothy Grant Southee",
+    "dateOfBirth": "December 11, 1988",
+    "placeOfBirth": "Whangarei, Northland, New Zealand",
+    "role": "Right-arm Fast-medium Bowler, Right-hand Batsman",
+    "teams": ["New Zealand", "Northern Districts", "Chennai Super Kings", "Mumbai Indians"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": false
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 15,
+      "balls": 22,
+      "fours": 2,
+      "sixes": 0,
+      "strikeRate": 68.18,
+      "notOut": false,
+      "highestScore": 15,
+      "average": 15.00,
+      "centuries": 0,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 9,
+      "maidens": 1,
+      "runs": 26,
+      "wickets": 4,
+      "economy": 2.89,
+      "average": 6.50,
+      "strikeRate": 13.50,
+      "bestFigures": "4/26"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 96,
+        "runs": 1947,
+        "average": 16.50,
+        "centuries": 0,
+        "halfCenturies": 1,
+        "highestScore": 77,
+        "wickets": 376,
+        "bowlingAverage": 28.25,
+        "bestBowling": "7/64",
+        "economy": 3.12,
+        "fiveWicketHauls": 15
+      },
+      "odi": {
+        "matches": 161,
+        "runs": 717,
+        "average": 13.26,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 55,
+        "wickets": 214,
+        "bowlingAverage": 33.49,
+        "bestBowling": "7/33",
+        "economy": 5.25,
+        "fiveWicketHauls": 2
+      },
+      "t20i": {
+        "matches": 118,
+        "runs": 140,
+        "average": 8.75,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 39,
+        "wickets": 140,
+        "bowlingAverage": 23.57,
+        "bestBowling": "5/18",
+        "economy": 8.11
+      }
+    },
+    "achievements": [
+      "ICC World Test Championship Winner (2021)",
+      "New Zealand's leading Test wicket-taker (376 wickets)",
+      "15 five-wicket hauls in Test cricket",
+      "New Zealand Test Captain"
+    ]
+  },
+  {
+    "id": "player_taylor_010",
+    "name": "Ross Taylor",
+    "fullName": "Luteru Ross Poutoa Lote Taylor",
+    "dateOfBirth": "March 8, 1984",
+    "placeOfBirth": "Lower Hutt, Wellington, New Zealand",
+    "role": "Right-hand Batsman, Right-arm Off-break Bowler",
+    "teams": ["New Zealand", "Central Districts", "Delhi Daredevils", "Pune Warriors"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Retired Player",
+      "opponent": "Various",
+      "result": "Retired 2022",
+      "playerOfTheMatch": true
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 181,
+      "balls": 147,
+      "fours": 19,
+      "sixes": 6,
+      "strikeRate": 123.13,
+      "notOut": false,
+      "highestScore": 181,
+      "average": 181.00,
+      "centuries": 1,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 1,
+      "maidens": 0,
+      "runs": 8,
+      "wickets": 0,
+      "economy": 8.00,
+      "average": 0.00,
+      "strikeRate": 0.00,
+      "bestFigures": "N/A"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 112,
+        "runs": 7683,
+        "average": 44.66,
+        "centuries": 19,
+        "halfCenturies": 35,
+        "highestScore": 290,
+        "wickets": 2,
+        "bowlingAverage": 117.00,
+        "bestBowling": "1/0",
+        "economy": 3.50
+      },
+      "odi": {
+        "matches": 236,
+        "runs": 8607,
+        "average": 47.55,
+        "centuries": 21,
+        "halfCenturies": 51,
+        "highestScore": 181,
+        "wickets": 1,
+        "bowlingAverage": 46.00,
+        "bestBowling": "1/0",
+        "economy": 4.60
+      },
+      "t20i": {
+        "matches": 102,
+        "runs": 1909,
+        "average": 26.15,
+        "centuries": 0,
+        "halfCenturies": 7,
+        "highestScore": 63,
+        "wickets": 0,
+        "bowlingAverage": 0.00,
+        "bestBowling": "N/A",
+        "economy": 0.00
+      }
+    },
+    "achievements": [
+      "New Zealand's leading run-scorer in ODIs (8,607 runs)",
+      "19 Test centuries with highest score of 290",
+      "21 ODI centuries",
+      "ICC World Test Championship Winner (2021)",
+      "Retired as one of New Zealand's greatest batsmen"
+    ]
+  },
+  {
+    "id": "player_guptill_011",
+    "name": "Martin Guptill",
+    "fullName": "Martin James Guptill",
+    "dateOfBirth": "September 30, 1986",
+    "placeOfBirth": "Auckland, New Zealand",
+    "role": "Right-hand Opening Batsman, Right-arm Medium Bowler",
+    "teams": ["New Zealand", "Auckland", "Mumbai Indians", "Guyana Amazon Warriors"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": true
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 237,
+      "balls": 163,
+      "fours": 24,
+      "sixes": 11,
+      "strikeRate": 145.40,
+      "notOut": true,
+      "highestScore": 237,
+      "average": 237.00,
+      "centuries": 1,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 0,
+      "maidens": 0,
+      "runs": 0,
+      "wickets": 0,
+      "economy": 0.00,
+      "average": 0.00,
+      "strikeRate": 0.00,
+      "bestFigures": "N/A"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 47,
+        "runs": 2586,
+        "average": 29.38,
+        "centuries": 3,
+        "halfCenturies": 17,
+        "highestScore": 189
+      },
+      "odi": {
+        "matches": 198,
+        "runs": 7346,
+        "average": 41.62,
+        "centuries": 18,
+        "halfCenturies": 39,
+        "highestScore": 237
+      },
+      "t20i": {
+        "matches": 122,
+        "runs": 3531,
+        "average": 31.81,
+        "centuries": 2,
+        "halfCenturies": 20,
+        "highestScore": 105
+      }
+    },
+    "achievements": [
+      "ICC Cricket World Cup Runner-up (2015, 2019)",
+      "237* in ODI - highest score by a New Zealander",
+      "18 ODI centuries",
+      "New Zealand's leading T20I run-scorer (3,531 runs)"
+    ]
+  },
+  {
+    "id": "player_neesham_012",
+    "name": "Jimmy Neesham",
+    "fullName": "James Douglas Sheahan Neesham",
+    "dateOfBirth": "September 17, 1990",
+    "placeOfBirth": "Auckland, New Zealand",
+    "role": "Left-hand Batsman, Right-arm Medium-fast Bowler",
+    "teams": ["New Zealand", "Auckland", "Kings XI Punjab", "Wellington Firebirds"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": true
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 97,
+      "balls": 66,
+      "fours": 9,
+      "sixes": 5,
+      "strikeRate": 146.97,
+      "notOut": false,
+      "highestScore": 97,
+      "average": 97.00,
+      "centuries": 0,
+      "halfCenturies": 1
+    },
+    "bowling": {
+      "overs": 5,
+      "maidens": 0,
+      "runs": 32,
+      "wickets": 2,
+      "economy": 6.40,
+      "average": 16.00,
+      "strikeRate": 15.00,
+      "bestFigures": "2/32"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 12,
+        "runs": 709,
+        "average": 33.76,
+        "centuries": 1,
+        "halfCenturies": 4,
+        "highestScore": 137,
+        "wickets": 8,
+        "bowlingAverage": 52.12,
+        "bestBowling": "2/17",
+        "economy": 3.20
+      },
+      "odi": {
+        "matches": 77,
+        "runs": 1506,
+        "average": 28.96,
+        "centuries": 0,
+        "halfCenturies": 6,
+        "highestScore": 97,
+        "wickets": 72,
+        "bowlingAverage": 33.47,
+        "bestBowling": "5/27",
+        "economy": 5.65
+      },
+      "t20i": {
+        "matches": 71,
+        "runs": 1005,
+        "average": 22.33,
+        "centuries": 0,
+        "halfCenturies": 3,
+        "highestScore": 48,
+        "wickets": 44,
+        "bowlingAverage": 30.59,
+        "bestBowling": "3/16",
+        "economy": 8.20
+      }
+    },
+    "achievements": [
+      "ICC World Test Championship Winner (2021)",
+      "ICC T20 World Cup Runner-up (2021)",
+      "Powerful all-rounder with explosive batting",
+      "Known for finishing abilities"
+    ]
+  },
+  {
+    "id": "player_latham_013",
+    "name": "Tom Latham",
+    "fullName": "Thomas William Latham",
+    "dateOfBirth": "April 2, 1992",
+    "placeOfBirth": "Christchurch, Canterbury, New Zealand",
+    "role": "Left-hand Batsman, Wicket-keeper",
+    "teams": ["New Zealand", "Canterbury", "Kolkata Knight Riders"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": true
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 145,
+      "balls": 194,
+      "fours": 16,
+      "sixes": 2,
+      "strikeRate": 74.74,
+      "notOut": false,
+      "highestScore": 145,
+      "average": 145.00,
+      "centuries": 1,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 0,
+      "maidens": 0,
+      "runs": 0,
+      "wickets": 0,
+      "economy": 0.00,
+      "average": 0.00,
+      "strikeRate": 0.00,
+      "bestFigures": "N/A"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 82,
+        "runs": 5406,
+        "average": 40.33,
+        "centuries": 13,
+        "halfCenturies": 28,
+        "highestScore": 264
+      },
+      "odi": {
+        "matches": 142,
+        "runs": 4205,
+        "average": 35.04,
+        "centuries": 7,
+        "halfCenturies": 25,
+        "highestScore": 145
+      },
+      "t20i": {
+        "matches": 4,
+        "runs": 22,
+        "average": 7.33,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 18
+      }
+    },
+    "achievements": [
+      "ICC World Test Championship Winner (2021)",
+      "13 Test centuries with highest score of 264",
+      "7 ODI centuries",
+      "New Zealand Test Vice-Captain"
+    ]
+  },
+  {
+    "id": "player_henry_014",
+    "name": "Matt Henry",
+    "fullName": "Matthew James Henry",
+    "dateOfBirth": "December 14, 1991",
+    "placeOfBirth": "Christchurch, Canterbury, New Zealand",
+    "role": "Right-arm Fast-medium Bowler, Right-hand Batsman",
+    "teams": ["New Zealand", "Canterbury", "Kings XI Punjab"],
+    "match": {
+      "date": "Recent",
+      "venue": "Various",
+      "format": "Test/ODI/T20I",
+      "matchNumber": "Current Player",
+      "opponent": "Various",
+      "result": "Active Player",
+      "playerOfTheMatch": false
+    },
+    "batting": {
+      "innings": 1,
+      "runs": 6,
+      "balls": 10,
+      "fours": 0,
+      "sixes": 0,
+      "strikeRate": 60.00,
+      "notOut": false,
+      "highestScore": 6,
+      "average": 6.00,
+      "centuries": 0,
+      "halfCenturies": 0
+    },
+    "bowling": {
+      "overs": 8,
+      "maidens": 1,
+      "runs": 20,
+      "wickets": 3,
+      "economy": 2.50,
+      "average": 6.67,
+      "strikeRate": 16.00,
+      "bestFigures": "3/20"
+    },
+    "careerStats": {
+      "test": {
+        "matches": 25,
+        "runs": 201,
+        "average": 8.04,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 27,
+        "wickets": 90,
+        "bowlingAverage": 30.28,
+        "bestBowling": "5/30",
+        "economy": 3.45,
+        "fiveWicketHauls": 2
+      },
+      "odi": {
+        "matches": 62,
+        "runs": 88,
+        "average": 6.29,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 15,
+        "wickets": 141,
+        "bowlingAverage": 25.50,
+        "bestBowling": "5/30",
+        "economy": 5.20,
+        "fiveWicketHauls": 3
+      },
+      "t20i": {
+        "matches": 17,
+        "runs": 8,
+        "average": 4.00,
+        "centuries": 0,
+        "halfCenturies": 0,
+        "highestScore": 4,
+        "wickets": 24,
+        "bowlingAverage": 20.25,
+        "bestBowling": "4/8",
+        "economy": 7.85
+      }
+    },
+    "achievements": [
+      "ICC World Test Championship Winner (2021)",
+      "141 ODI wickets at average of 25.50",
+      "3 five-wicket hauls in ODI cricket",
+      "Known for swing bowling"
+    ]
+  }
+]
+
